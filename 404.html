@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — abugahgah.com</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2335507A'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23F4F2EB' font-family='monospace' font-weight='bold'>AG</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --diamantblau:#35507A;--diamantblau-deep:#22344F;
+  --paper:#F4F2EB;--ink:#1D2530;--ink-soft:#5A6373;--line:#E2DFD4;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#181E26;--ink:#E8E6DF;--ink-soft:#9AA4B2;--line:#2C3440}
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans',system-ui,sans-serif;text-align:center;padding:24px;gap:1.2rem;
+}
+.odo{
+  display:flex;gap:2px;background:#0C1017;padding:5px 6px;border-radius:6px;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.7);
+}
+.odo span{
+  font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:2rem;line-height:1;
+  color:#F2F0E8;background:linear-gradient(#2A2F38 0%,#14181F 45%,#0B0E13 55%,#1C2129 100%);
+  padding:.35rem .4rem;border-radius:2px;min-width:1.3em;
+}
+p{color:var(--ink-soft);max-width:26rem}
+a{
+  font-family:'IBM Plex Mono',monospace;font-size:.85rem;font-weight:600;
+  color:var(--diamantblau);text-decoration:none;
+  border:1.5px solid var(--diamantblau);border-radius:8px;padding:.6rem 1.2rem;
+}
+a:hover{background:var(--diamantblau);color:#fff}
+@media (prefers-color-scheme: dark){ a{color:#8FB0D8;border-color:#8FB0D8} a:hover{background:#8FB0D8;color:#181E26} }
+</style>
+</head>
+<body>
+<div class="odo" role="img" aria-label="404"><span>4</span><span>0</span><span>4</span></div>
+<p>Diese Seite gibt es nicht. Der Kilometerzähler ist trotzdem weitergelaufen.</p>
+<a href="/">← Zurück zur Startseite</a>
+</body>
+</html>

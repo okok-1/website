@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hashem Abu Gahgah — IT & Projekte</title>
+<meta name="description" content="Hashem Abu Gahgah — Fachinformatiker Systemintegration (in Ausbildung), Hannover. Eigene Web-Apps, IT-Security & M365.">
+<link rel="canonical" href="https://abugahgah.com/">
+<meta name="theme-color" content="#22344F">
+<meta name="theme-color" content="#181E26" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Hashem Abu Gahgah">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hashem Abu Gahgah — IT & Projekte">
+<meta property="og:description" content="Fachinformatiker Systemintegration (in Ausbildung), Hannover. Eigene Web-Apps, IT-Security & M365.">
+<meta property="og:url" content="https://abugahgah.com/">
+<meta property="og:image" content="https://abugahgah.com/og.png">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Hashem Abu Gahgah","url":"https://abugahgah.com","jobTitle":"Fachinformatiker Systemintegration (Auszubildender)","address":{"@type":"PostalAddress","addressLocality":"Hannover","addressCountry":"DE"}}
+</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2335507A'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23F4F2EB' font-family='monospace' font-weight='bold'>AG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --diamantblau:#35507A;
+  --diamantblau-deep:#22344F;
+  --diamantblau-tint:#DFE6F0;
+  --paper:#F4F2EB;
+  --paper-line:#E2DFD4;
+  --ink:#1D2530;
+  --ink-soft:#5A6373;
+  --stamp-red:#9A3B2E;
+  --ok-green:#3D6B4F;
+  --card:#FFFFFF;
+  --accent:#35507A;
+  --mono:'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --sans:'IBM Plex Sans', -apple-system, 'Segoe UI', sans-serif;
+  --disp:'Barlow Condensed', var(--sans);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:16.5px;
+}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--diamantblau);outline-offset:3px;border-radius:3px}
+
+/* ---------- Kopfband: Diamantblau ---------- */
+header{
+  background:linear-gradient(175deg, var(--diamantblau-deep) 0%, var(--diamantblau) 100%);
+  color:#fff;
+  padding:calc(1rem + env(safe-area-inset-top)) 0 2.4rem;
+}
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-bottom:2rem;
+}
+.prompt{
+  font-family:var(--mono);font-size:.8rem;color:#B9C6DB;letter-spacing:.06em;
+}
+.prompt::before{content:"~$ ";color:#8FA6C4}
+.lang-toggle{
+  display:flex;gap:2px;background:rgba(255,255,255,.12);
+  border-radius:999px;padding:3px;
+}
+.lang-toggle button{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;
+  background:none;border:0;color:#B9C6DB;cursor:pointer;
+  padding:.3rem .7rem;border-radius:999px;
+}
+.lang-toggle button[aria-pressed="true"]{background:var(--paper);color:var(--diamantblau-deep);font-weight:600}
+
+.hero h1{
+  font-family:var(--disp);
+  font-weight:700;
+  font-size:clamp(2.4rem, 7vw, 4rem);
+  line-height:1.02;
+  letter-spacing:.015em;
+  text-transform:uppercase;
+}
+.hero .role{
+  margin-top:.6rem;
+  font-size:clamp(1rem, 2.6vw, 1.15rem);
+  color:#D7DFEC;
+  max-width:34rem;
+}
+.hero .role strong{color:#fff;font-weight:600}
+
+/* VDO-Kilometerzähler — Signatur + Easteregg-Trigger */
+.odo-wrap{margin-top:1.6rem;display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.odo{
+  display:flex;gap:2px;background:#0C1017;padding:5px 6px;border-radius:6px;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.7), 0 1px 0 rgba(255,255,255,.12);
+  cursor:pointer;user-select:none;
+}
+.odo-digit{
+  font-family:var(--mono);font-weight:600;font-size:clamp(1rem,3.4vw,1.35rem);line-height:1;
+  color:#F2F0E8;background:linear-gradient(#2A2F38 0%,#14181F 45%,#0B0E13 55%,#1C2129 100%);
+  padding:.32rem .3rem;border-radius:2px;min-width:1.25em;text-align:center;
+  transition:transform .12s;
+}
+.odo-digit.last{color:#0C1017;background:linear-gradient(#F4F2EB,#D8D4C6)}
+.odo.rolling .odo-digit{transform:translateY(-1px)}
+.odo-label{font-family:var(--mono);font-size:.68rem;color:#B9C6DB;letter-spacing:.1em;line-height:1.5;text-transform:uppercase}
+
+/* ---------- Sektionen ---------- */
+section{padding:2.8rem 0 0}
+.sec-label{
+  font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-soft);
+  display:flex;align-items:center;gap:.8rem;margin-bottom:1.4rem;
+}
+.sec-label::after{content:"";flex:1;height:1px;background:var(--paper-line)}
+
+/* Apps: Stempelkarten */
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:14px;
+}
+.app{
+  background:var(--card);
+  border:1px solid var(--paper-line);
+  border-radius:10px;
+  padding:1.05rem 1.1rem 1rem;
+  color:inherit;display:flex;flex-direction:column;gap:.35rem;
+  box-shadow:0 1px 2px rgba(29,37,48,.05);
+  transition:transform .15s, box-shadow .15s, border-color .15s;
+  position:relative;
+}
+.app:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(34,52,79,.12);border-color:var(--diamantblau-tint);text-decoration:none}
+.app h3{font-size:1.02rem;font-weight:600;padding-right:1.2rem}
+.app p{font-size:.86rem;color:var(--ink-soft);flex:1}
+.app .tag{
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--accent);
+  margin-top:.35rem;
+}
+.app .dot{
+  position:absolute;top:1.1rem;right:1rem;width:8px;height:8px;border-radius:50%;
+  background:var(--ok-green);
+}
+.app.wip .dot{background:var(--stamp-red)}
+
+/* Über mich */
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem}
+.about-grid p{color:var(--ink-soft);font-size:.95rem}
+.about-grid p strong{color:var(--ink)}
+.timeline{list-style:none;border-left:2px solid var(--diamantblau-tint);padding-left:1.1rem;margin-top:.2rem}
+.timeline li{position:relative;padding-bottom:1rem;font-size:.9rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.42rem;
+  width:9px;height:9px;border-radius:50%;
+  background:var(--accent);border:2px solid var(--paper);
+}
+.timeline .when{font-family:var(--mono);font-size:.72rem;color:var(--ink-soft);letter-spacing:.05em;display:block}
+.timeline .what{font-weight:600}
+.timeline .sub{color:var(--ink-soft);font-size:.84rem}
+
+/* Skills */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  font-family:var(--mono);font-size:.76rem;
+  background:var(--card);border:1px solid var(--paper-line);
+  padding:.32rem .7rem;border-radius:999px;color:var(--ink);
+}
+.chip.head{background:var(--diamantblau);border-color:var(--diamantblau);color:#fff;font-weight:600}
+.skill-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:.7rem}
+
+/* Praxis-Log */
+.worklog{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.worklog li{
+  background:var(--card);border:1px solid var(--paper-line);border-radius:8px;
+  padding:.75rem .95rem;font-size:.86rem;color:var(--ink-soft);
+}
+.worklog li b{
+  display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--accent);margin-bottom:.15rem;font-weight:600;
+}
+@media (max-width:640px){.worklog{grid-template-columns:1fr}}
+
+/* Kontakt */
+.contact{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  font-family:var(--mono);font-size:.82rem;letter-spacing:.04em;
+  border:1.5px solid var(--accent);border-radius:8px;
+  padding:.6rem 1.2rem;color:var(--accent);font-weight:600;
+  transition:background .15s,color .15s;
+}
+.btn:hover{background:var(--accent);color:#fff;text-decoration:none}
+.btn.solid{background:var(--diamantblau);color:#fff}
+.btn.solid:hover{background:var(--diamantblau-deep);border-color:var(--diamantblau-deep)}
+
+footer{
+  margin-top:3.2rem;border-top:1px solid var(--paper-line);
+  padding:1.4rem 0 calc(2.2rem + env(safe-area-inset-bottom));
+  font-family:var(--mono);font-size:.72rem;color:var(--ink-soft);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- GAH MODE (Easteregg) ---------- */
+#gah{
+  position:fixed;inset:0;z-index:50;display:none;
+  background:#ffe600;
+  font-family:'Arial Black',Arial,sans-serif;
+  flex-direction:column;align-items:center;justify-content:center;
+  cursor:pointer;user-select:none;overflow:hidden;
+  transition:background .2s;
+}
+#gah.on{display:flex}
+#gah-word{
+  font-size:clamp(38px,11vw,130px);font-weight:900;letter-spacing:-.03em;
+  color:#111;text-align:center;line-height:.95;word-break:break-all;padding:0 12px;
+  transition:transform .1s;
+}
+#gah-hint{margin-top:22px;font-family:var(--mono);font-size:13px;color:#111;opacity:.65}
+#gah-count{
+  position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;
+  font-family:var(--mono);font-size:12px;color:#111;
+  background:rgba(255,255,255,.5);padding:4px 10px;border-radius:999px;
+}
+#gah-close{
+  position:absolute;top:calc(10px + env(safe-area-inset-top));left:14px;
+  font-family:var(--mono);font-size:13px;background:#111;color:#ffe600;
+  border:0;border-radius:999px;padding:6px 14px;cursor:pointer;
+}
+.bab{position:fixed;font-weight:900;color:#111;pointer-events:none;animation:fly 1.2s ease-out forwards}
+@keyframes fly{
+  from{opacity:1;transform:translateY(0) rotate(0) scale(1)}
+  to{opacity:0;transform:translateY(-140px) rotate(25deg) scale(1.6)}
+}
+
+
+/* Skip link */
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:60;
+  background:var(--diamantblau-deep);color:#fff;
+  padding:.6rem 1rem;font-family:var(--mono);font-size:.8rem;border-radius:0 0 8px 0;
+}
+.skip:focus{left:0}
+
+/* Scroll reveal (added via JS only when motion is allowed) */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Dark mode — Norden */
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#181E26;
+    --paper-line:#2C3440;
+    --ink:#E8E6DF;
+    --ink-soft:#9AA4B2;
+    --card:#222A35;
+    --diamantblau-tint:#33445C;
+    --accent:#8FB0D8;
+  }
+  .app{box-shadow:none}
+  .app:hover{box-shadow:0 6px 16px rgba(0,0,0,.45)}
+  .odo{border-color:rgba(255,255,255,.25)}
+}
+
+/* Print — Seite als Kurz-CV druckbar */
+@media print{
+  header{background:none;color:var(--ink);padding:0 0 .5rem}
+  .hero .role{color:#444}
+  .hero .role strong{color:#000}
+  .topbar,.odo-wrap,#gah,.skip{display:none !important}
+  body{font-size:12pt;background:#fff;color:#000}
+  .app,.worklog li,.chip{box-shadow:none;border-color:#bbb;background:#fff}
+  .app .dot{display:none}
+  a{color:#000}
+  section{padding:1.2rem 0 0}
+}
+
+@media (max-width:640px){.about-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#apps" data-de="Zum Inhalt springen" data-en="Skip to content"></a>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="prompt">whoami</div>
+      <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+        <button id="btn-de" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+    <div class="hero">
+      <h1>Hashem<br>Abu&nbsp;Gahgah</h1>
+      <p class="role" data-de="<strong>Fachinformatiker Systemintegration</strong> (in Ausbildung), Hannover. Ich baue Web-Apps für Probleme, die ich wirklich habe — vom Diesel-Scheckheft bis zum Prüfungstrainer." data-en="<strong>IT specialist for system integration</strong> (apprentice), Hanover, Germany. I build web apps for problems I actually have — from a diesel service log to an exam trainer."></p>
+      <div class="odo-wrap">
+        <div class="odo" id="odo" title="" role="img" aria-label="abugahgah"></div>
+        <div class="odo-label" data-de="abugahgah.com<br>läuft wie der 200 D: langsam, aber ewig" data-en="abugahgah.com<br>runs like the 200 D: slow, but forever"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="apps">
+    <h2 class="sec-label" data-de="Eigene Projekte — gebaut mit KI-Unterstützung" data-en="Personal projects — built with AI assistance"></h2>
+    <div class="grid">
+      <a class="app" href="#"><span class="dot"></span><h3>W124 Scheckheft</h3><p data-de="Digitales Wartungsheft für meinen 1989er Mercedes 200 D. VDO-Optik inklusive." data-en="Digital service log for my 1989 Mercedes 200 D. VDO gauge styling included."></p><span class="tag">REACT · PWA</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>Meal-Prep-Planer</h3><p data-de="Protein- und Kalorien-Tracking mit KI-Vorschlägen für die Woche." data-en="Protein and calorie tracking with AI meal suggestions for the week."></p><span class="tag">REACT · AI</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>AP2-Trainer</h3><p data-de="Leitner-Karteikasten für die IHK-Abschlussprüfung. 5 Boxen, Countdown, Fragenkatalog." data-en="Leitner flashcard system for the final IHK exam. 5 boxes, countdown, question bank."></p><span class="tag">REACT · PWA</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>Blitzblank</h3><p data-de="Putzplan-Rotation für den Haushalt." data-en="Chore rotation for the household."></p><span class="tag">REACT · PWA</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>Ticket-Doku-Generator</h3><p data-de="Support-Tickets schneller und sauberer dokumentieren." data-en="Document support tickets faster and cleaner."></p><span class="tag">REACT · TOOL</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>Vamos!</h3><p data-de="Spanisch-Rollenspiele, um echte Gespräche zu üben." data-en="Spanish role-play scenarios for practicing real conversations."></p><span class="tag">REACT · AI</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>Diesel al Sur</h3><p data-de="Fahrspiel: mit dem 200 D Richtung Süden." data-en="Driving game: heading south in the 200 D."></p><span class="tag">GAME</span></a>
+      <a class="app" href="#"><span class="dot"></span><h3>Abschlussprojekt-Planer</h3><p data-de="Planung und Tracking fürs IHK-Abschlussprojekt." data-en="Planning and tracking for the final IHK project."></p><span class="tag">REACT · PWA</span></a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec-label" data-de="Über mich" data-en="About"></h2>
+    <div class="about-grid">
+      <div>
+        <p data-de="<strong>Die Apps sind Nebenprodukt, nicht Lebensinhalt.</strong> Tagsüber Managed Services: Support, Monitoring, IT-Security und M365-Administration. Der Rest passiert größtenteils offline: am W124 in Diamantblau schrauben (seit Juli 2026 mit H-Kennzeichen), kochen, Spanisch lernen. Wenn mich dabei ein Problem nervt, wird gelegentlich eine App draus — deshalb benutze ich sie auch wirklich." data-en="<strong>The apps are a by-product, not the point.</strong> By day: managed services — support, monitoring, IT security and M365 administration. The rest happens mostly offline: wrenching on a Diamantblau W124 (historic plates since July 2026), cooking, learning Spanish. When something annoys me along the way, it occasionally turns into an app — which is why I actually use them."></p>
+      </div>
+      <div>
+        <ul class="timeline">
+          <li>
+            <span class="when">08/2024 — <span data-de="heute" data-en="today"></span></span>
+            <span class="what" data-de="Ausbildung Fachinformatiker Systemintegration" data-en="Apprenticeship, IT Specialist (System Integration)"></span><br>
+            <span class="sub">Compipower GmbH · Managed Services & IT-Security</span>
+          </li>
+          <li>
+            <span class="when">2027 (<span data-de="geplant" data-en="planned"></span>)</span>
+            <span class="what" data-de="IHK-Abschluss" data-en="IHK final qualification"></span><br>
+            <span class="sub" data-de="Abschlussprojekt & AP2" data-en="Final project & AP2 exam"></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="praxis">
+    <h2 class="sec-label" data-de="Aus der Praxis — anonymisierte Auswahl" data-en="From the field — anonymized selection"></h2>
+    <ul class="worklog">
+      <li><b>Sophos Firewall</b><span data-de="Neue WLAN-SSID ohne Internet: fehlende Firewallregeln und DHCP-Zuordnung diagnostiziert und behoben (Fernwartung)." data-en="New Wi-Fi SSID without internet: diagnosed and fixed missing firewall rules and DHCP mapping (remote)."></span></li>
+      <li><b>SSL VPN + MFA</b><span data-de="Sicheren Home-Office-Zugang per SSL VPN mit Multi-Faktor-Authentifizierung eingerichtet." data-en="Set up secure home-office access via SSL VPN with multi-factor authentication."></span></li>
+      <li><b>M365 Conditional Access</b><span data-de="Richtlinien-Audit durchgeführt; Lücken in dynamischen Gruppenmitgliedschaften identifiziert." data-en="Audited policies; identified gaps in dynamic group memberships."></span></li>
+      <li><b>Security-Assessments</b><span data-de="CyberFit-Assessments bei mehreren Kunden durchgeführt und strukturiert dokumentiert." data-en="Ran CyberFit security assessments across multiple clients with structured documentation."></span></li>
+      <li><b>Monitoring & Support</b><span data-de="Ticketbearbeitung über N-able: Brute-Force-Analysen, VSS-/GroupPolicy- und NETLOGON-Fehler." data-en="Ticket work via N-able monitoring: brute-force analysis, VSS/Group Policy and NETLOGON errors."></span></li>
+      <li><b>Netzwerk-Diagnose</b><span data-de="Doppel-NAT hinter FritzBox/UniFi identifiziert und öffentliche IP-Zuordnung per Debug-Terminal geklärt." data-en="Identified double NAT behind FritzBox/UniFi and traced the public IP mapping via debug terminal."></span></li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2 class="sec-label">Skills</h2>
+    <div class="skill-row">
+      <span class="chip head">IT-Security</span>
+      <span class="chip">Sophos Firewall</span><span class="chip">Hornetsecurity</span><span class="chip">MFA / Conditional Access</span><span class="chip">Security-Assessments</span>
+    </div>
+    <div class="skill-row">
+      <span class="chip head">Microsoft & Support</span>
+      <span class="chip">M365-Administration</span><span class="chip">N-able Monitoring</span><span class="chip" data-de="Ticket-Dokumentation" data-en="Ticket documentation"></span><span class="chip" data-de="Fernwartung" data-en="Remote support"></span>
+    </div>
+    <div class="skill-row">
+      <span class="chip head" data-de="Web & Hosting" data-en="Web & hosting"></span>
+      <span class="chip">GitHub Pages</span><span class="chip">DNS & Domains</span><span class="chip">HTML / CSS</span><span class="chip" data-de="PWA-Deployment" data-en="PWA deployment"></span>
+    </div>
+    <div class="skill-row">
+      <span class="chip head" data-de="Sprachen" data-en="Languages"></span>
+      <span class="chip" data-de="Deutsch" data-en="German"></span><span class="chip" data-de="Arabisch (Muttersprache)" data-en="Arabic (native)"></span><span class="chip" data-de="Englisch" data-en="English"></span><span class="chip" data-de="Spanisch (lernend)" data-en="Spanish (learning)"></span>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2 class="sec-label" data-de="Kontakt" data-en="Contact"></h2>
+    <div class="contact">
+      <a class="btn solid" href="mailto:mail@abugahgah.com">E-Mail</a>
+      <a class="btn" href="#" rel="me">GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem">
+    <span>© 2026 Hashem Abu Gahgah · Hannover</span>
+    <span data-de="Eine HTML-Datei, null Frameworks." data-en="One HTML file, zero frameworks."></span>
+  </div>
+</footer>
+
+<!-- GAH MODE -->
+<div id="gah" aria-hidden="true">
+  <button id="gah-close" onclick="closeGah(event)">✕ exit</button>
+  <div id="gah-count">gah-count: <span id="gah-n">0</span></div>
+  <div id="gah-word">ABUGAHGAH</div>
+  <div id="gah-hint">click / tap anywhere. that's it. that's the mode.</div>
+</div>
+
+<script>
+/* ---------- i18n ---------- */
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-de]').forEach(el=>{
+    el.innerHTML = el.dataset[lang];
+  });
+  document.getElementById('btn-de').setAttribute('aria-pressed', lang==='de');
+  document.getElementById('btn-en').setAttribute('aria-pressed', lang==='en');
+}
+const initialLang = ((navigator.language||'de').toLowerCase().startsWith('en')) ? 'en' : 'de';
+setLang(initialLang);
+
+/* ---------- Scroll reveal ---------- */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('main section').forEach(sec=>{
+    sec.classList.add('reveal'); io.observe(sec);
+  });
+}
+
+/* ---------- Odometer roll-in ---------- */
+const TARGET = 'ABUGAHGAH';
+const odo = document.getElementById('odo');
+const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+TARGET.split('').forEach((ch,i)=>{
+  const d = document.createElement('span');
+  d.className = 'odo-digit' + (i===TARGET.length-1 ? ' last' : '');
+  d.textContent = reduced ? ch : CHARS[Math.floor(Math.random()*CHARS.length)];
+  odo.appendChild(d);
+});
+
+if(!reduced){
+  odo.classList.add('rolling');
+  const digits = [...odo.children];
+  digits.forEach((d,i)=>{
+    let ticks = 8 + i*4;
+    const iv = setInterval(()=>{
+      ticks--;
+      d.textContent = ticks<=0 ? TARGET[i] : CHARS[Math.floor(Math.random()*CHARS.length)];
+      if(ticks<=0){ clearInterval(iv); if(i===digits.length-1) odo.classList.remove('rolling'); }
+    }, 55);
+  });
+}
+
+/* ---------- Easteregg: 5x auf den Kilometerzähler ---------- */
+let taps = 0, tapTimer = null;
+odo.addEventListener('click', ()=>{
+  taps++;
+  clearTimeout(tapTimer);
+  tapTimer = setTimeout(()=>{ taps = 0; }, 1500);
+  if(taps >= 5){ taps = 0; openGah(); }
+});
+
+/* ---------- GAH MODE ---------- */
+const gah = document.getElementById('gah');
+const gahWord = document.getElementById('gah-word');
+const gahHint = document.getElementById('gah-hint');
+const gahN = document.getElementById('gah-n');
+const syll = ['GAH','BU','A','GAHGAH','BUGA','AH','GRRAH','BLUB'];
+const bgs = ['#ffe600','#ff5ec4','#5effa0','#5ec8ff','#ff8c5e','#d05eff'];
+let n = 0;
+
+function openGah(){
+  gah.classList.add('on');
+  gah.setAttribute('aria-hidden','false');
+  document.body.style.overflow = 'hidden';
+}
+function closeGah(e){
+  e.stopPropagation();
+  gah.classList.remove('on');
+  gah.setAttribute('aria-hidden','true');
+  document.body.style.overflow = '';
+  gah.style.background = '#ffe600';
+  gahWord.textContent = 'ABUGAHGAH';
+}
+document.addEventListener('keydown', e=>{ if(e.key==='Escape' && gah.classList.contains('on')) closeGah(e); });
+
+gah.addEventListener('click', (e)=>{
+  n++; gahN.textContent = n;
+  gahWord.textContent = gahWord.textContent.length > 40
+    ? 'ABUGAHGAH'
+    : gahWord.textContent + syll[Math.floor(Math.random()*syll.length)];
+  gahWord.style.transform = `rotate(${(Math.random()*8-4).toFixed(1)}deg) scale(${(0.95+Math.random()*0.15).toFixed(2)})`;
+  gah.style.background = bgs[Math.floor(Math.random()*bgs.length)];
+
+  const b = document.createElement('div');
+  b.className = 'bab';
+  b.textContent = syll[Math.floor(Math.random()*syll.length)] + '!';
+  b.style.left = e.clientX + 'px';
+  b.style.top = e.clientY + 'px';
+  b.style.fontSize = (16 + Math.random()*30) + 'px';
+  gah.appendChild(b);
+  setTimeout(()=>b.remove(), 1300);
+
+  if(n===20) gahHint.textContent = 'why are you still clicking';
+  if(n===50) gahHint.textContent = 'ok this is impressive tbh';
+  if(n===100) gahHint.textContent = '💯 certified gah-master';
+});
+</script>
+</body>
+</html>
